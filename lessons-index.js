@@ -239,6 +239,24 @@ const LESSONS_INDEX = [
     dataPath: "lessons/2026-11-19/flashcards-data.js",
   },
 
+  {
+    id: "2026-11-26",
+    date: "2026-11-26",
+    title: "AULA 29: Roteiro de Viagem — Planejando a China",
+    theme: "旅程を語る語彙・北京とサンパウロの比較・観光の日程",
+    dataVar: "LESSON_DATA_20261126",
+    dataPath: "lessons/2026-11-26/flashcards-data.js",
+  },
+
+  {
+    id: "2026-12-03",
+    date: "2026-12-03",
+    title: "AULA 30: Viajando com a Família Brasileira",
+    theme: "家族旅行の調整表現（combinar, esperar, concordar, discordar, descansar）",
+    dataVar: "LESSON_DATA_20261203",
+    dataPath: "lessons/2026-12-03/flashcards-data.js",
+  },
+
   // 次のレッスンはここに追加:
 
 ];
