@@ -257,6 +257,33 @@ const LESSONS_INDEX = [
     dataPath: "lessons/2026-12-03/flashcards-data.js",
   },
 
+  {
+    id: "2026-12-10",
+    date: "2026-12-10",
+    title: "AULA 31: Problemas Durante a Viagem",
+    theme: "旅行中のトラブル・esperança/esperar・天候・遅刻の文化差",
+    dataVar: "LESSON_DATA_20261210",
+    dataPath: "lessons/2026-12-10/flashcards-data.js",
+  },
+
+  {
+    id: "2026-12-22",
+    date: "2026-12-22",
+    title: "AULA 32: Comer Juntos à Mesa",
+    theme: "食事を分け合う語彙・学校制度の話",
+    dataVar: "LESSON_DATA_20261222",
+    dataPath: "lessons/2026-12-22/flashcards-data.js",
+  },
+
+  {
+    id: "2026-12-24",
+    date: "2026-12-24",
+    title: "AULA 33: Pedindo Comida e Comentando o Restaurante",
+    theme: "レストランでの注文表現・接客・会計についてのコメント",
+    dataVar: "LESSON_DATA_20261224",
+    dataPath: "lessons/2026-12-24/flashcards-data.js",
+  },
+
   // 次のレッスンはここに追加:
 
 ];
